@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Wallet App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Wallet</h1>
+        </header>
+        <main>
+            <section class="balance-section">
+                <h2>Current Balance</h2>
+                <div class="balance-display">
+                    <span class="currency">₹</span>
+                    <span id="balance">0</span>
+                </div>
+            </section>
+            <section class="add-money-section">
+                <h2>Add Money</h2>
+                <div class="button-group">
+                    <button id="add500" class="add-btn">+ ₹500</button>
+                    <button id="add1000" class="add-btn">+ ₹1000</button>
+                    <button id="add2000" class="add-btn">+ ₹2000</button>
+                </div>
+            </section>
+            <section class="withdraw-section">
+                <h2>Withdraw Money</h2>
+                <div class="withdraw-input">
+                    <input type="number" id="withdrawAmount" placeholder="Enter amount" min="1">
+                    <button id="withdrawBtn" class="withdraw-btn">Withdraw</button>
+                </div>
+            </section>
+            <section class="message-section">
+                <div id="message" class="message"></div>
+            </section>
+            <section class="history-section">
+                <h2>Transaction History</h2>
+                <ul id="transactionHistory" class="history-list"></ul>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
